@@ -3,6 +3,7 @@ import { Phone, MessageCircle, Instagram } from 'lucide-react';
 
 const FloatingContact = () => {
   return (
+    
     <div className="floating-contact">
       <a href="https://www.instagram.com/jmd_dj_maghar?stkn=MXB5c251MGtxaTczYQ==" target="_blank" rel="noreferrer" className="float-btn instagram">
         <Instagram size={28} />
