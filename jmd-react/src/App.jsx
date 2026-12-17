@@ -34,6 +34,7 @@ const SLIDES = [
 ];
 
 const SERVICES = [
+  
   {
     icon: "🎧",
     title: "DJ (डीजे)",
